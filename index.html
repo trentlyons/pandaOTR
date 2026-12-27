@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Official website for pandaOTR, a UK gaming creator and livestreamer. Find my streams, latest videos and social channels across Twitch, YouTube, TikTok, Instagram and X.">
+  <meta name="theme-color" content="#10111a">
+  <title>pandaOTR | UK Gaming Creator &amp; Livestreamer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://trentlyons.github.io/pandaOTR/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Trent",
+    "alternateName": ["pandaOTR", "@pandaOTR"],
+    "description": "UK gaming creator and livestreamer known online as pandaOTR.",
+    "url": "https://trentlyons.github.io/pandaOTR/",
+    "sameAs": [
+      "https://www.tiktok.com/@pandaOTR",
+      "https://www.instagram.com/pandaOTR_/",
+      "https://www.twitch.tv/pandaOTR_live",
+      "https://kick.com/pandaotr",
+      "https://www.youtube.com/@pandaOTR",
+      "https://x.com/pandaOTR"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="home">
+      <img class="profile-picture" src="profile-pic.webp" alt="pandaOTR profile photo" width="148" height="148">
+      <a class="wordmark" href="#home" aria-label="pandaOTR home">panda<span>OTR</span></a>
+      <p class="eyebrow">OFFICIAL CREATOR SITE</p>
+      <h1>UK Gaming Creator <span>&amp; Livestreamer</span></h1>
+      <p class="intro">
+        I’m Trent, known online as <strong>pandaOTR</strong>, a UK-based gaming creator.
+        Catch the latest streams, watch videos and find all my socials below.
+      </p>
+
+      <nav class="social-links" aria-label="Social media">
+        <a href="https://www.twitch.tv/pandaOTR_live" target="_blank" rel="noopener noreferrer" aria-label="Twitch" title="Twitch">
+          <img src="https://cdn.simpleicons.org/twitch/FFFFFF" alt="" width="23" height="23"><span>Twitch</span>
+        </a>
+        <a href="https://kick.com/pandaotr" target="_blank" rel="noopener noreferrer" aria-label="Kick" title="Kick">
+          <img src="https://cdn.simpleicons.org/kick/FFFFFF" alt="" width="23" height="23"><span>Kick</span>
+        </a>
+        <a href="https://www.youtube.com/@pandaOTR" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+          <img src="https://cdn.simpleicons.org/youtube/FFFFFF" alt="" width="23" height="23"><span>YouTube</span>
+        </a>
+        <a href="https://www.tiktok.com/@pandaOTR" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+          <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="" width="23" height="23"><span>TikTok</span>
+        </a>
+        <a href="https://www.instagram.com/pandaOTR_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" width="23" height="23"><span>Instagram</span>
+        </a>
+        <a href="https://x.com/pandaOTR" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+          <img src="https://cdn.simpleicons.org/x/FFFFFF" alt="" width="23" height="23"><span>X</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="feed-section" aria-labelledby="live-heading">
+        <div class="section-heading">
+          <p class="eyebrow">LIVE CONTENT</p>
+          <h2 id="live-heading">Watch on Twitch</h2>
+          <p>When I’m live, you’ll be able to watch right here.</p>
+        </div>
+        <div class="embed-frame">
+          <div class="player-shell twitch-player-shell">
+            <div id="twitch-embed" aria-label="Twitch livestream player"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feed-section" aria-labelledby="youtube-heading">
+        <div class="section-heading">
+          <p class="eyebrow">VIDEOS &amp; HIGHLIGHTS</p>
+          <h2 id="youtube-heading">Latest on YouTube</h2>
+          <p>Videos and highlights from the channel.</p>
+        </div>
+        <div class="embed-frame">
+          <div class="player-shell youtube-player-shell">
+            <iframe
+              src="https://www.youtube.com/embed/videoseries?list=UU39K5ZKoB2VBLLV0MNnwUhQ&origin=https%3A%2F%2Ftrentlyons.github.io"
+              title="pandaOTR latest YouTube uploads"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="footer-brand" href="#home">pandaOTR</a>
+      <p>Official links and content from pandaOTR.</p>
+      <p class="copyright">© <span id="year"></span> pandaOTR</p>
+    </footer>
+  </div>
+
+  <script src="https://player.twitch.tv/js/embed/v1.js"></script>
+  <script>
+    new Twitch.Player("twitch-embed", {
+      channel: "pandaotr_live",
+      width: "100%",
+      height: "100%",
+      parent: ["trentlyons.github.io"]
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
