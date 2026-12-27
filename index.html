@@ -84,17 +84,28 @@
           <h2 id="youtube-heading">Latest on YouTube</h2>
           <p>Videos and highlights from the channel.</p>
         </div>
-        <div class="embed-frame">
-          <div class="player-shell youtube-player-shell">
-            <iframe
-              src="https://www.youtube.com/embed/videoseries?list=UU39K5ZKoB2VBLLV0MNnwUhQ&origin=https%3A%2F%2Ftrentlyons.github.io"
-              title="pandaOTR latest YouTube uploads"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen>
-            </iframe>
+        <div class="youtube-featured-wrap">
+          <div class="embed-frame youtube-featured-frame">
+            <div class="player-shell youtube-player-shell">
+              <iframe id="youtube-featured-player"
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID_PLACEHOLDER?rel=0"
+                title="Featured pandaOTR YouTube video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
+            </div>
           </div>
+          <p id="youtube-featured-title" class="featured-video-title">Loading latest video…</p>
         </div>
+        <div class="video-grid-heading">
+          <h3>More videos</h3>
+          <p>Choose a video to play it above.</p>
+        </div>
+        <div id="youtube-video-grid" class="youtube-video-grid" aria-live="polite">
+          <p class="video-loading">Loading videos from YouTube…</p>
+        </div>
+        <p id="youtube-status" class="youtube-status" role="status"></p>
       </section>
     </main>
 
@@ -105,13 +116,14 @@
     </footer>
   </div>
 
+  <script src="config.js"></script>
   <script src="https://player.twitch.tv/js/embed/v1.js"></script>
   <script>
     new Twitch.Player("twitch-embed", {
       channel: "pandaotr_live",
       width: "100%",
       height: "100%",
-      parent: ["trentlyons.github.io"]
+      parent: ["trentlyons.github.io", "pandaotr.com", "www.pandaotr.com"]
     });
   </script>
   <script src="script.js"></script>
